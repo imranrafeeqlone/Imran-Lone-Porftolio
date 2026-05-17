@@ -1,10 +1,12 @@
 {
   "files": {
-    "main.js": "/Imran-Lone-Porftolio/static/js/main.804d5513.js",
+    "main.js": "/Imran-Lone-Porftolio/static/js/main.8c5ffddb.js",
+    "static/media/dashboard2.png.png": "/Imran-Lone-Porftolio/static/media/dashboard2.png.657b428f574a43803511.png",
+    "static/media/dashboard1.png.png": "/Imran-Lone-Porftolio/static/media/dashboard1.png.814ba4fc23592d587fcb.png",
     "index.html": "/Imran-Lone-Porftolio/index.html",
-    "main.804d5513.js.map": "/Imran-Lone-Porftolio/static/js/main.804d5513.js.map"
+    "main.8c5ffddb.js.map": "/Imran-Lone-Porftolio/static/js/main.8c5ffddb.js.map"
   },
   "entrypoints": [
-    "static/js/main.804d5513.js"
+    "static/js/main.8c5ffddb.js"
   ]
 }
